@@ -2,6 +2,7 @@
 ## https://pnpm.io/settings
 
 
+## https://pnpm.io/workspaces
 packages:
    - A-meta/*
    - B-packages/*

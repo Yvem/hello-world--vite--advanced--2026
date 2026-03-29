@@ -1,3 +1,17 @@
 {
-  "name": "@monorepo/react--some-component"
+	"name": "@monorepo/react--some-component",
+	"exports": {
+		".": "./src/App.tsx"
+	},
+	"dependencies": {
+	},
+	"devDependencies": {
+		"@types/node": "catalog:",
+		"@types/react": "catalog:",
+		"typescript": "catalog:",
+		"react-dom": "catalog:"
+	},
+	"peerDependencies": {
+		"react": "catalog:"
+	}
 }
