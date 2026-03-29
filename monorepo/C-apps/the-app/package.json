@@ -11,7 +11,8 @@
 	"dependencies": {
 		"react": "catalog:",
 		"react-dom": "catalog:",
-		"@monorepo/react--some-component": "workspace:"
+		"@monorepo/react--some-component": "workspace:",
+		"@monorepo/css--some-styles": "workspace:"
 	},
 	"devDependencies": {
 		"@types/node": "catalog:",

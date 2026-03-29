@@ -40,10 +40,29 @@ importers:
 
   B-packages/css--some-styles: {}
 
-  B-packages/react--some-component: {}
+  B-packages/react--some-component:
+    devDependencies:
+      '@types/node':
+        specifier: 'catalog:'
+        version: 25.5.0
+      '@types/react':
+        specifier: 'catalog:'
+        version: 19.2.14
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.2.4(react@19.2.4)
+      typescript:
+        specifier: 'catalog:'
+        version: 6.0.2
 
   C-apps/the-app:
     dependencies:
+      '@monorepo/css--some-styles':
+        specifier: 'workspace:'
+        version: link:../../B-packages/css--some-styles
+      '@monorepo/react--some-component':
+        specifier: 'workspace:'
+        version: link:../../B-packages/react--some-component
       react:
         specifier: 'catalog:'
         version: 19.2.4

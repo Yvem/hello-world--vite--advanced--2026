@@ -1,3 +1,6 @@
 {
-  "name": "@monorepo/css--some-styles"
+	"name": "@monorepo/css--some-styles",
+	"exports": {
+		".": "./src/index.css"
+	}
 }

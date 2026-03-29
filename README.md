@@ -9,3 +9,6 @@ corepack enable
 pnpm -v
 
 ```
+
+
+https://registry.vite.dev/
